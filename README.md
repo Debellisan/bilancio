@@ -10,6 +10,17 @@ App per smartphone che registra gli alimenti mangiati pasto per pasto e confront
 - gestisce l'elenco degli alimenti: In casa, valori, alimenti nuovi;
 - esporta in Excel il riepilogo dei giorni, lo storico con una riga per alimento mangiato, l'elenco degli alimenti e un foglio per giorno, oltre a una copia di sicurezza completa da ripristinare su un altro telefono.
 
+## Che cosa aggiunge la versione 2
+
+- punteggio dei trigliceridi con le cinque voci del foglio Excel (alcol, zuccheri, calorie oltre l'obiettivo, carboidrati a cena, fibra) e ora di cena, da cui dipende il limite dei carboidrati serali;
+- consigli per ogni valore presi dal foglio Consigli, con i grammi dei primi tre alimenti adatti segnati in casa e il loro abbinamento;
+- controllo degli abbinamenti per pasto (ossalati con calcio, legumi e verdure a foglia con vitamina C, caffè lontano), con l'avviso dentro il pasto; i gruppi si modificano nella scheda di ogni alimento;
+- media del colesterolo degli ultimi 7 giorni sotto il valore del giorno;
+- grafici dello storico per 14, 30 o 90 giorni: calorie, grassi saturi, fibra, colesterolo e trigliceridi, con il dettaglio di ogni giorno al tocco della barra;
+- importazione a scelta: alimenti con In casa, obiettivi, giorni mancanti, consigli e abbinamenti.
+
+Verificata sui 17 giorni del file Excel: trigliceridi, consigli, abbinamenti e ora di cena coincidono (182 confronti). Fanno eccezione gli alimenti suggeriti, che nell'Excel non compaiono per un difetto della formula AGGREGATE.
+
 ## Pubblicazione gratuita su GitHub Pages
 
 1. Su github.com, «New repository»: nome `bilancio`, visibilità Public (il codice non contiene dati personali, che restano nel telefono).

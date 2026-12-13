@@ -159,4 +159,35 @@ label input, label textarea { margin-top: 4px; }
 .bottoni { display: flex; gap: 8px; }
 .bottoni button { flex: 1; }
 .campi-ob { display: grid; gap: 10px; }
+
+/* versione 2 */
+.campi3 { display: grid; grid-template-columns: 1fr 0.7fr 1.1fr; gap: 8px; margin: 12px 0 8px; }
+.campi3 input[type="time"] { min-height: 44px; }
+.rv-extra { font-size: 13px; margin-top: 2px; }
+.rv-extra.verde { color: var(--verde); } .rv-extra.giallo { color: var(--giallo); } .rv-extra.rosso { color: var(--rosso); }
+.consigli ul { list-style: none; margin: 0; padding: 0; }
+.consigli li { font-size: 14px; padding: 8px 0 8px 12px; border-left: 3px solid var(--bordo); margin: 0 0 6px; }
+.consigli li.verde { border-color: var(--verde); } .consigli li.giallo { border-color: #e0a400; } .consigli li.rosso { border-color: var(--rosso); }
+.consigli details { margin-top: 6px; }
+.consigli summary { color: var(--blu); font-weight: 600; font-size: 14px; padding: 6px 0; cursor: pointer; }
+.avviso-pasto { background: var(--giallo-sf); border-radius: 10px; padding: 7px 10px; font-size: 13px; margin: 6px 0; }
+.porzione.abb { color: var(--verde); }
+.grafico { padding: 12px 12px 8px; }
+.grafico h2 { font-size: 15px; margin-bottom: 2px; }
+.grafico svg { display: block; width: 100%; height: auto; overflow: visible; }
+.grafico .asse { stroke: var(--bordo); stroke-width: 1; }
+.grafico .rif { stroke: var(--tenue); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.grafico .ax { fill: var(--tenue); font-size: 10px; }
+.grafico .b-verde { fill: var(--verde); } .grafico .b-giallo { fill: #e0a400; } .grafico .b-rosso { fill: var(--rosso); }
+.grafico .hit { fill: transparent; cursor: pointer; }
+.grafico .hit.sel { fill: rgba(0, 0, 204, .10); }
+.tip { font-size: 13px; color: var(--testo); margin: 4px 2px 2px; min-height: 18px; }
+.titolo-sez { margin: 18px 4px 0; }
+.gruppi { display: grid; grid-template-columns: 1fr 1fr; gap: 0 10px; margin-bottom: 8px; }
+.gruppi .spunta { font-size: 15px; margin: 4px 0; }
+.opzione { align-items: flex-start; padding: 8px 0; border-bottom: 1px solid var(--bordo); margin: 0; }
+.opzione span { display: flex; flex-direction: column; gap: 2px; }
+.opzione small { font-size: 13px; color: var(--tenue); }
+.opzione.spenta { opacity: .45; }
+.foglio-dentro .bottoni { margin-top: 14px; }
 .benvenuto p { margin: 8px 0; }

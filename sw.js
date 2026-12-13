@@ -1,6 +1,6 @@
 /* Service worker: conserva i file dell'app perchè si apra anche senza connessione.
    A ogni nuova versione si cambia il nome della cache. */
-const CACHE = 'bilancio-1.0.0';
+const CACHE = 'bilancio-2.0.0';
 const FILE = [
   './', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest',
   'lib/xlsx.full.min.js', 'icone/icon-192.png', 'icone/icon-512.png', 'icone/apple-touch-icon.png',
